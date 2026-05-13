@@ -1,0 +1,7 @@
+{
+  "success": false,
+  "error": {
+    "code": "FINANCE_DASHBOARD_ERROR",
+    "message": "Failed to aggregate dashboard data: Failed to refresh Zoho token: Missing Zoho credentials in .env\nError: Failed to refresh Zoho token: Missing Zoho credentials in .env\n    at C:\\Users\\21623\\Downloads\\eazy-visa-erp-main\\eazy-visa-erp-main\\server\\src\\controllers\\zohoController.ts:60:11\n    at Generator.next (<anonymous>)\n    at C:\\Users\\21623\\Downloads\\eazy-visa-erp-main\\eazy-visa-erp-main\\server\\src\\controllers\\zohoController.ts:8:71\n    at new Promise (<anonymous>)\n    at __awaiter (C:\\Users\\21623\\Downloads\\eazy-visa-erp-main\\eazy-visa-erp-main\\server\\src\\controllers\\zohoController.ts:4:12)\n    at getAccessToken (C:\\Users\\21623\\Downloads\\eazy-visa-erp-main\\eazy-visa-erp-main\\server\\src\\controllers\\zohoController.ts:20:35)\n    at C:\\Users\\21623\\Downloads\\eazy-visa-erp-main\\eazy-visa-erp-main\\server\\src\\controllers\\zohoController.ts:540:29\n    at Generator.next (<anonymous>)\n    at C:\\Users\\21623\\Downloads\\eazy-visa-erp-main\\eazy-visa-erp-main\\server\\src\\controllers\\zohoController.ts:8:71\n    at new Promise (<anonymous>)"
+  }
+}
