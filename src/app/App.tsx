@@ -8,6 +8,7 @@ import { FinanceModule } from './components/modules/FinanceModule';
 import { HRModule } from './components/modules/HRModule';
 import { CommercialModule } from './components/modules/CommercialModule';
 import { VisaModule } from './components/modules/VisaModule';
+import { MarketingModule } from './components/modules/MarketingModule';
 import { SettingsModule } from './components/modules/SettingsModule';
 import { Toaster } from './components/ui/sonner';
 import type { MockUser } from './data/mockUsers';
@@ -84,6 +85,8 @@ export default function App() {
         return <VisaModule />;
       case 'settings':
         return <SettingsModule />;
+      case 'marketing':
+        return <MarketingModule />;
       default:
         return <DashboardModule />;
     }

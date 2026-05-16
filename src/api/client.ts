@@ -55,3 +55,6 @@ export const getBilletterieFinance = async (params: { from?: string; to?: string
 export const getBilletterieCommercial = async (params: { from?: string; to?: string }) => {
   return client.get('/billetterie/commercial', { params });
 };
+export const getMarketingDashboard = async () => {
+  return client.get('/marketing/dashboard');
+};

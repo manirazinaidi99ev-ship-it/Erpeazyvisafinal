@@ -14,6 +14,7 @@ import employeeRoutes from './routes/employees';
 import attendanceRoutes from './routes/attendanceRoutes';
 import billetterieRoutes from './routes/billetterie';
 import visaRoutes from './routes/visa';
+import marketingRoutes from './routes/marketing';
 
 console.log('--- ENV DEBUG ---');
 console.log('ZOHO_API_BASE:', process.env.ZOHO_API_BASE);
@@ -35,6 +36,7 @@ app.use('/api', employeeRoutes);
 app.use('/api/attendance', attendanceRoutes);
 app.use('/api/billetterie', billetterieRoutes);
 app.use('/api/visa', visaRoutes);
+app.use('/api/marketing', marketingRoutes);
 
 app.get('/', (req, res) => {
   res.send('Dashboard Backend is running');
@@ -43,3 +45,4 @@ app.get('/', (req, res) => {
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
 });
+// trigger restart

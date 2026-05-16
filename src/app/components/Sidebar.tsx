@@ -32,6 +32,7 @@ interface SidebarProps {
 
 const allModules = [
   { id: 'dashboard', label: 'Tableau de bord', icon: LayoutDashboard, departments: ['admin', 'it', 'marketing', 'finance', 'hr', 'ticketing', 'visa', 'commercial'] },
+  { id: 'marketing', label: 'Marketing', icon: TrendingUp, departments: ['admin', 'marketing'] },
   { id: 'finance', label: 'Finance', icon: DollarSign, departments: ['admin', 'finance'] },
   { id: 'hr', label: 'Ressources Humaines', icon: UserCog, departments: ['admin', 'hr'] },
   { id: 'commercial', label: 'Commercial', icon: ShoppingCart, departments: ['admin', 'commercial'] },
